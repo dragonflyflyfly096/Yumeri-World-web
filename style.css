@@ -1,0 +1,240 @@
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0;
+  color: #28242a;
+  background-color: #ffffff;
+  font-family: "Noto Sans TC", sans-serif;
+  line-height: 1.7;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+button {
+  font: inherit;
+}
+.mimitop {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 2;
+  display: flex;
+  justify-content: flex-end;
+  padding: 22px 5%;
+  color: #ffffff;
+}
+.mimitop nav {
+  display: flex;
+  gap: 24px;
+}
+.mimitop nav a {
+  font-size: 15px;
+  text-shadow: 0 1px 8px #14102a;
+}
+.mimitop nav a:hover {
+  color: #f5d9ff;
+}
+.mimifirst {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  gap: 30px;
+  background-image: url("assets/cover-stars.png");
+  background-size: cover;
+  background-position: center;
+}
+.game-logo {
+  width: 76%;
+  max-width: 640px;
+  max-height: 34vh;
+  object-fit: contain;
+  filter: drop-shadow(0 0 20px #d9d4ff);
+}
+.hero-button {
+  min-width: 190px;
+  padding: 12px 28px;
+  border: 1px solid #ffffff;
+  color: #ffffff;
+  background-color: rgba(255, 255, 255, 0.15);
+  text-align: center;
+  letter-spacing: 2px;
+}
+.hero-button:hover {
+  background-color: rgba(255, 255, 255, 0.3);
+}
+.scroll-cue {
+  position: absolute;
+  bottom: 22px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #ffffff;
+  font-size: 12px;
+  letter-spacing: 3px;
+  text-shadow: 0 1px 5px #111111;
+}
+.scroll-cue span {
+  font-size: 18px;
+}
+.mimigame {
+  width: 90%;
+  max-width: 1060px;
+  margin: 0 auto;
+  padding: 78px 0 72px;
+  text-align: center;
+}
+.mimigame h2,
+.miminews h1 {
+  margin: 0 0 28px;
+  color: #2e2750;
+  font-size: 36px;
+  font-weight: 500;
+  letter-spacing: 3px;
+}
+.screenshot-viewer {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 1px solid #b9b6c3;
+  background-color: #242449;
+  box-shadow: 0 18px 48px #e4e1ec;
+}
+.screenshot-viewer img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.carousel-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  margin: 16px 0 24px;
+  color: #605966;
+}
+.carousel-controls button {
+  width: 36px;
+  height: 36px;
+  border: 1px solid #c9c5cb;
+  border-radius: 50%;
+  background-color: #ffffff;
+  cursor: pointer;
+}
+.online-button {
+  display: inline-block;
+  min-width: 190px;
+  padding: 11px 24px;
+  border: 1px solid #aaa2c5;
+  border-radius: 999px;
+  color: #39305c;
+  background-color: #f5f1ff;
+}
+.online-button:hover {
+  background-color: #e9ddff;
+}
+.miminews {
+  padding: 54px 20px 76px;
+  border-top: 1px solid #ddd9e1;
+  text-align: center;
+  background-color: #faf9fb;
+}
+.miminews h1 {
+  margin-bottom: 12px;
+}
+.miminews h2 {
+  margin: 0 0 10px;
+  color: #41384c;
+  font-size: 22px;
+  font-weight: 500;
+}
+.mimilist {
+  max-width: 600px;
+  margin: 28px auto 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.mimilist article {
+  padding: 24px 30px;
+  border: 1px solid #d5cfe0;
+  border-radius: 16px;
+  background-color: #ffffff;
+  box-shadow: 0 8px 24px #ece9f3;
+}
+.mimilist p {
+  margin: 4px 0;
+}
+.mimilist p:first-child {
+  color: #8c829e;
+  font-size: 14px;
+}
+.hahahami {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  padding: 30px 20px 24px;
+  color: #aaaaaa;
+  background-color: #080808;
+  text-align: center;
+  font-size: 13px;
+}
+.hahahami > img {
+  width: 180px;
+  max-height: 56px;
+  object-fit: contain;
+}
+.hahahami nav,
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px 24px;
+}
+.hahahami nav a,
+.footer-links a {
+  color: #dddddd;
+}
+.hahahami a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+.hahahami p {
+  margin: 0;
+  color: #888888;
+}
+@media (max-width: 600px) {
+  .mimitop {
+    justify-content: center;
+    padding: 15px 10px;
+  }
+  .mimitop nav {
+    gap: 14px;
+  }
+  .mimitop nav a {
+    font-size: 13px;
+  }
+  .game-logo {
+    width: 86%;
+    max-height: 30vh;
+  }
+  .mimigame {
+    width: 92%;
+    padding: 54px 0;
+  }
+  .mimigame h2,
+  .miminews h1 {
+    font-size: 28px;
+  }
+  .online-button {
+    min-width: 170px;
+  }
+}
